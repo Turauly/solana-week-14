@@ -1,5 +1,7 @@
 # Неделя 14 · Capstone build week — Liquidity Vault (вариант А)
 
+**Сайт (devnet):** https://turauly.github.io/solana-week-14/ · RPC-дашборд: https://turauly.github.io/solana-week-14/dashboard.html
+
 Итоговый продукт: учебный DeFi-vault на Solana, которым можно пользоваться **без терминала**.
 
 Пользователи вносят токен A в общий «котёл» и получают share-токены — долю. Администратор меняет
